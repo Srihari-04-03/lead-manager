@@ -1,0 +1,6 @@
+name,email,company,country
+John Doe,john@acme.com,Acme,India
+Jane Smith,jane@globex.com,Globex,USA
+John Doe,JOHN@acme.com ,Acme,India
+Bad Email,not-an-email,Initech,UK
+Mike Ross,mike@pearson.com,Pearson,USA
